@@ -47,7 +47,7 @@ export const featured = {
   logo: "/images/siyl/logo.webp",
   poster: "/images/siyl/trailer-poster.webp",
   backdrop: "/images/siyl/bg-lane.webp",
-  trailer: "https://www.youtube-nocookie.com/embed/qRIOwZdyv8s",
+  trailer: "https://www.youtube-nocookie.com/embed/yyEJzgADXrA",
 };
 
 export const games: Game[] = [
@@ -62,7 +62,7 @@ export const games: Game[] = [
       { icon: "steam", label: "Steam", url: "https://store.steampowered.com/app/5040850/Stay_in_Your_Lane/?utm_source=portfolio" },
       { icon: "itch", label: "itch.io", url: "https://solico.itch.io/stay-in-your-lane" },
     ],
-    media: [video("qRIOwZdyv8s"), ...shots("Stay in Your Lane", ["clash-farm", "clash-jungle", "danger", "build-turret", "tech-grove", "campaign-map", "take-aim", "history", "last-stand", "clash-peaks", "push-jungle"])],
+    media: [video("yyEJzgADXrA"), ...shots("Stay in Your Lane", ["clash-farm", "clash-jungle", "danger", "build-turret", "tech-grove", "campaign-map", "take-aim", "history", "last-stand", "clash-peaks", "push-jungle"])],
   },
   {
     name: "Not Fooling Anyone",
