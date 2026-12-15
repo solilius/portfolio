@@ -47,7 +47,7 @@ export const featured = {
   logo: "/images/siyl/logo.webp",
   poster: "/images/siyl/trailer-poster.webp",
   backdrop: "/images/siyl/bg-lane.webp",
-  trailer: "https://www.youtube-nocookie.com/embed/yyEJzgADXrA",
+  trailer: "https://www.youtube-nocookie.com/embed/LlSVEe7MPmg",
 };
 
 export const games: Game[] = [
